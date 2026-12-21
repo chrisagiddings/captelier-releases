@@ -3,5 +3,18 @@
   <channel>
     <title>Captelier</title>
     <!-- New items go below this line. -->
+    <item>
+      <title>Captelier 0.1.0 beta (build 163)</title>
+      <pubDate>Mon, 21 Dec 2026 04:51:52 +0000</pubDate>
+      <sparkle:version>163</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Fixes and improvements.</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.1.0-beta.163/Captelier-b00fd69.dmg" type="application/octet-stream" sparkle:edSignature="Q8fMdPfGAJ4KVqE4Hyp6MUO7zdjSTra5xGsyAIDOLl2xzmg4EKsuAFFXn5um9I+Y6m3WaAqDtJa+HUJay5WhBQ==" length="6651442"/>
+      <!-- commit: b00fd69 -->
+    </item>
   </channel>
 </rss>

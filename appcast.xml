@@ -4,6 +4,19 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.10.2 beta (build 194)</title>
+      <pubDate>Tue, 22 Dec 2026 21:36:36 +0000</pubDate>
+      <sparkle:version>194</sparkle:version>
+      <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Unsorted no longer gets stuck on folders in Google Drive and other cloud drives</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.2-beta.194/Captelier-9765695.dmg" type="application/octet-stream" sparkle:edSignature="Wdnb54+sAn4FleKI/WHa1zN3zgGMnPvtANxbPFuWYfWGaiAwlNScWeTCn4CmZly043oTa2i//fVF+thlqrvECg==" length="7622066"/>
+      <!-- commit: 9765695 -->
+    </item>
+    <item>
       <title>Captelier 0.10.1 beta (build 192)</title>
       <pubDate>Tue, 22 Dec 2026 21:20:29 +0000</pubDate>
       <sparkle:version>192</sparkle:version>

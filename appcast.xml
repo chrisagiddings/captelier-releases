@@ -4,6 +4,30 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.10.1 beta (build 192)</title>
+      <pubDate>Tue, 22 Dec 2026 21:20:29 +0000</pubDate>
+      <sparkle:version>192</sparkle:version>
+      <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Give Advanced settings their own tab</li>
+        <li>Bring the tester guide up to date for 0.10.0</li>
+        <li>Let Captelier answer ⇧⌘3, ⇧⌘4 and ⇧⌘5</li>
+        <li>Share anonymous suggestion counts, if you agree, and keep Settings a fixed size</li>
+        <li>Suggest projects with Apple’s on-device model, and show where each suggestion came from</li>
+        <li>Suggest tags from the screenshots most like each one</li>
+        <li>Hide other apps while taking a screenshot</li>
+        <li>Recognize screenshots from Windows, Android, iPhones and other languages</li>
+        <li>Suggest the right sub-project when a screenshot fits a family but not one member</li>
+        <li>Put projects inside projects, one level deep</li>
+        <li>Creating a project keeps you where you were, and dropping screenshots on Unsorted takes them out of their project</li>
+        <li>Keep the DMG's hidden folder out of the window</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.1-beta.192/Captelier-38d882c.dmg" type="application/octet-stream" sparkle:edSignature="g5sZucbBRKyl/CmsBdrkNuIWdtONgMsNcT8nX7ZHaWtjApmUbwP6+0dONywFNMoaaCGPiqmWsl7AG3TFfq7fAA==" length="7622051"/>
+      <!-- commit: 38d882c -->
+    </item>
+    <item>
       <title>Captelier 0.1.0 beta (build 165)</title>
       <pubDate>Mon, 21 Dec 2026 05:18:37 +0000</pubDate>
       <sparkle:version>165</sparkle:version>

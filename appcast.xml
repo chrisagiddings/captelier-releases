@@ -4,6 +4,19 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.10.16 beta (build 240)</title>
+      <pubDate>Wed, 23 Dec 2026 23:47:08 +0000</pubDate>
+      <sparkle:version>240</sparkle:version>
+      <sparkle:shortVersionString>0.10.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Fixed Captelier quitting straight away every time it opened, once it was watching about 30 folders.</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.16-beta.240/Captelier-Beta-159910c.dmg" type="application/octet-stream" sparkle:edSignature="iEjidYP9x0zifiRM9MHEF3XVOi3lz++3uYknlBVD/LK1Uz92XrwdLWpDfN5b2AfQMkTLrYMCS0yNx52xuEndBw==" length="7427489"/>
+      <!-- commit: 159910c -->
+    </item>
+    <item>
       <title>Captelier 0.10.15 beta (build 234)</title>
       <pubDate>Wed, 23 Dec 2026 15:07:10 +0000</pubDate>
       <sparkle:version>234</sparkle:version>

@@ -11,10 +11,10 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Name beta DMGs Captelier-Beta-&lt;commit&gt;, and move older DMGs to _OLD</li>
-        <li>Fix a launch crash, answers about screenshots that didn't stick, and Unsorted spilling past the window</li>
-        <li>List projects the same way everywhere, with sub-projects under their parent</li>
-        <li>Keep a fixed download link for the newest beta</li>
+        <li>Fixed a crash when macOS opened Captelier in the background, such as at login.</li>
+        <li>Fixed "Is this a screenshot?" coming back after you'd answered it, most often in Google Drive.</li>
+        <li>Fixed Unsorted spilling past the top and bottom of the window on smaller screens.</li>
+        <li>Projects are listed the same way everywhere, with each sub-project under its parent, as in "Customers › Acme".</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.15-beta.234/Captelier-Beta-126b0e1.dmg" type="application/octet-stream" sparkle:edSignature="qUkbB4s0Rj1K65mrHRvzEWBV3tY5CfDIuiF0N0WBJtJps9Tn4ak+IAwN7W0bkHPKQrZRAWIuuoUtTU7/kJ5aBQ==" length="7426541"/>
       <!-- commit: 126b0e1 -->
@@ -27,7 +27,8 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Edit button in the info panel, and a hint that clicking the capture preview edits it</li>
+        <li>The info panel has an Edit button, which opens the screenshots you've selected in Preview or the editor you chose.</li>
+        <li>Clicking the small preview after a capture opens the screenshot for editing, and now says so.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.13-beta.225/Captelier-f89ed48.dmg" type="application/octet-stream" sparkle:edSignature="LmX2HP3g+/9qhwht4xFfEZzgIcQ1OhtsVEnl6Oqhj5gPJmPVdxmhdSaIz4+lPxFGFzwT0vMgb4/LaMZSWhppAQ==" length="7417393"/>
       <!-- commit: f89ed48 -->
@@ -40,8 +41,8 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Delete moves screenshots to the Trash, which offers to move them back</li>
-        <li>Rename screenshots added to a project with its name format</li>
+        <li>The Delete key moves screenshots to the Trash, and the Trash offers to put each one back where it was.</li>
+        <li>A project can rename the screenshots you add to it, or that macOS saves there, with its own name format.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.12-beta.223/Captelier-683696c.dmg" type="application/octet-stream" sparkle:edSignature="LUcalMOk7Uid32ZpsUuyVap3a1oMANI3Bh/+vDot9U07LIvVkoKl+Wvt4WWbo+C68VecmBsJyccFiluXpjd2BA==" length="7410292"/>
       <!-- commit: 683696c -->
@@ -54,13 +55,11 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Warn Before Quitting (⌘Q), and offer to keep Captelier running</li>
-        <li>Ask before quitting while Captelier answers ⇧⌘3, ⇧⌘4 and ⇧⌘5</li>
-        <li>Name a project's new screenshots with a name format of its own</li>
-        <li>Debug builds can fill the isolated demo library from a file</li>
-        <li>Recognize screenshots from Linux desktops and the iOS Simulator</li>
-        <li>Restore Captelier's Spotlight results when something else clears them</li>
-        <li>Recognize screenshots from CleanShot X and Shottr</li>
+        <li>Screenshots from CleanShot X, Shottr, the iOS Simulator and Linux desktops are recognized by their names.</li>
+        <li>A project can name the screenshots Captelier takes for it, from the date, the project's name and a counter.</li>
+        <li>Warn Before Quitting (⌘Q), in the Captelier menu, can keep Captelier running in the menu bar when you press ⌘Q.</li>
+        <li>Captelier asks before quitting while it answers ⇧⌘3, ⇧⌘4 and ⇧⌘5.</li>
+        <li>Captelier's results in Spotlight come back if something else clears them.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.10-beta.219/Captelier-1b04a15.dmg" type="application/octet-stream" sparkle:edSignature="B8gsF1YXiCdu3qae7Y58eW0vdmplTnrRmWHgN/RoqQXE94g/VPhJ+49KPD9VcQzXXsS/xhcT5gfWvKzgxm6qCQ==" length="7353160"/>
       <!-- commit: 1b04a15 -->
@@ -73,7 +72,7 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Beta builds show a yellow BETA band on their app icon</li>
+        <li>Beta builds show a yellow BETA band on their app icon.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.5-beta.201/Captelier-32d0b5b.dmg" type="application/octet-stream" sparkle:edSignature="8uqro2AE1jE2NEtdP+L0pY/gxi9Dmj8asObzpkKZanMGbmLXg8YZ8r/mPRoO7mJ5DDfRYBV1Wc3eWyRmLRtuBw==" length="7251433"/>
       <!-- commit: 32d0b5b -->
@@ -86,7 +85,7 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Use the brand's beta yellow and accent color, and write "100 to 999 screenshots"</li>
+        <li>Captelier's colors match its brand, and large counts read as "100 to 999 screenshots".</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.4-beta.198/Captelier-0739033.dmg" type="application/octet-stream" sparkle:edSignature="aWbFH8a8ujrzRglkOH39jpMFPge+YOpJ6S9NrRyfrtLg1erFCeNZXttFX734X2s6kpKyae6bQLaQNJRUBUgpBg==" length="7632944"/>
       <!-- commit: 0739033 -->
@@ -99,7 +98,7 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Show faint placeholder screenshots while Unsorted loads</li>
+        <li>Unsorted shows faint placeholders while it loads.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.3-beta.196/Captelier-5dad358.dmg" type="application/octet-stream" sparkle:edSignature="KlunMvM5V035tYfhqi+hgmyI3yqbRngSHFsbWHMQliTSLHBclWOC/Oi/frfef2qBR5ralw7WtJgCfWRSp060DA==" length="7634053"/>
       <!-- commit: 5dad358 -->
@@ -112,7 +111,7 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Unsorted no longer gets stuck on folders in Google Drive and other cloud drives</li>
+        <li>Unsorted no longer gets stuck on folders in Google Drive and other cloud drives.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.2-beta.194/Captelier-9765695.dmg" type="application/octet-stream" sparkle:edSignature="Wdnb54+sAn4FleKI/WHa1zN3zgGMnPvtANxbPFuWYfWGaiAwlNScWeTCn4CmZly043oTa2i//fVF+thlqrvECg==" length="7622066"/>
       <!-- commit: 9765695 -->
@@ -125,18 +124,14 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Give Advanced settings their own tab</li>
-        <li>Bring the tester guide up to date for 0.10.0</li>
-        <li>Let Captelier answer ⇧⌘3, ⇧⌘4 and ⇧⌘5</li>
-        <li>Share anonymous suggestion counts, if you agree, and keep Settings a fixed size</li>
-        <li>Suggest projects with Apple’s on-device model, and show where each suggestion came from</li>
-        <li>Suggest tags from the screenshots most like each one</li>
-        <li>Hide other apps while taking a screenshot</li>
-        <li>Recognize screenshots from Windows, Android, iPhones and other languages</li>
-        <li>Suggest the right sub-project when a screenshot fits a family but not one member</li>
-        <li>Put projects inside projects, one level deep</li>
-        <li>Creating a project keeps you where you were, and dropping screenshots on Unsorted takes them out of their project</li>
-        <li>Keep the DMG's hidden folder out of the window</li>
+        <li>Captelier suggests a project for each screenshot with Apple's on-device model, and shows why.</li>
+        <li>It suggests tags, and the right sub-project when a screenshot fits a family of projects.</li>
+        <li>Projects can hold sub-projects, one level deep.</li>
+        <li>Captelier can answer ⇧⌘3, ⇧⌘4 and ⇧⌘5 itself, and hide other apps while it takes a screenshot.</li>
+        <li>Screenshots from Windows, Android, iPhone and Macs in other languages are recognized.</li>
+        <li>You can choose to share anonymous counts of how suggestions did, to help make them better.</li>
+        <li>Advanced settings have their own tab.</li>
+        <li>Creating a project keeps you where you were, and dropping screenshots on Unsorted takes them out of their project.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.1-beta.192/Captelier-38d882c.dmg" type="application/octet-stream" sparkle:edSignature="g5sZucbBRKyl/CmsBdrkNuIWdtONgMsNcT8nX7ZHaWtjApmUbwP6+0dONywFNMoaaCGPiqmWsl7AG3TFfq7fAA==" length="7622051"/>
       <!-- commit: 38d882c -->
@@ -149,7 +144,7 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Bring the tester guide up to date, with screenshots</li>
+        <li>No changes to the app since the build before.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.1.0-beta.165/Captelier-d2dd231.dmg" type="application/octet-stream" sparkle:edSignature="hDf40Cf/5Zi+XPpeubkArXDM9h44CZBctmnQ574xeYTdKSCbf1N0SKWla7wDqSsXV2i3hrlRjJqpoL+/H2AbDg==" length="6953731"/>
       <!-- commit: d2dd231 -->
@@ -162,7 +157,7 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <description><![CDATA[<ul>
-        <li>Fixes and improvements.</li>
+        <li>The first beta.</li>
       </ul>]]></description>
       <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.1.0-beta.163/Captelier-b00fd69.dmg" type="application/octet-stream" sparkle:edSignature="Q8fMdPfGAJ4KVqE4Hyp6MUO7zdjSTra5xGsyAIDOLl2xzmg4EKsuAFFXn5um9I+Y6m3WaAqDtJa+HUJay5WhBQ==" length="6651442"/>
       <!-- commit: b00fd69 -->

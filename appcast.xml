@@ -4,6 +4,20 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.10.12 beta (build 223)</title>
+      <pubDate>Wed, 23 Dec 2026 01:56:47 +0000</pubDate>
+      <sparkle:version>223</sparkle:version>
+      <sparkle:shortVersionString>0.10.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Delete moves screenshots to the Trash, which offers to move them back</li>
+        <li>Rename screenshots added to a project with its name format</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.12-beta.223/Captelier-683696c.dmg" type="application/octet-stream" sparkle:edSignature="LUcalMOk7Uid32ZpsUuyVap3a1oMANI3Bh/+vDot9U07LIvVkoKl+Wvt4WWbo+C68VecmBsJyccFiluXpjd2BA==" length="7410292"/>
+      <!-- commit: 683696c -->
+    </item>
+    <item>
       <title>Captelier 0.10.10 beta (build 219)</title>
       <pubDate>Wed, 23 Dec 2026 00:34:54 +0000</pubDate>
       <sparkle:version>219</sparkle:version>

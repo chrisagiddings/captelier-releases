@@ -4,6 +4,25 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.10.10 beta (build 219)</title>
+      <pubDate>Wed, 23 Dec 2026 00:34:54 +0000</pubDate>
+      <sparkle:version>219</sparkle:version>
+      <sparkle:shortVersionString>0.10.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Warn Before Quitting (⌘Q), and offer to keep Captelier running</li>
+        <li>Ask before quitting while Captelier answers ⇧⌘3, ⇧⌘4 and ⇧⌘5</li>
+        <li>Name a project's new screenshots with a name format of its own</li>
+        <li>Debug builds can fill the isolated demo library from a file</li>
+        <li>Recognize screenshots from Linux desktops and the iOS Simulator</li>
+        <li>Restore Captelier's Spotlight results when something else clears them</li>
+        <li>Recognize screenshots from CleanShot X and Shottr</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.10.10-beta.219/Captelier-1b04a15.dmg" type="application/octet-stream" sparkle:edSignature="B8gsF1YXiCdu3qae7Y58eW0vdmplTnrRmWHgN/RoqQXE94g/VPhJ+49KPD9VcQzXXsS/xhcT5gfWvKzgxm6qCQ==" length="7353160"/>
+      <!-- commit: 1b04a15 -->
+    </item>
+    <item>
       <title>Captelier 0.10.5 beta (build 201)</title>
       <pubDate>Tue, 22 Dec 2026 21:59:46 +0000</pubDate>
       <sparkle:version>201</sparkle:version>

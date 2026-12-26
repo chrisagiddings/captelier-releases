@@ -4,6 +4,22 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.12.1 beta (build 284)</title>
+      <pubDate>Sat, 26 Dec 2026 23:56:20 +0000</pubDate>
+      <sparkle:version>284</sparkle:version>
+      <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>Fixed "File Latest Screenshot" in Shortcuts sometimes saying there's no screenshot when you'd just taken one.</li>
+        <li>Captelier now runs only on Macs with Apple silicon. On an Intel Mac, the version you have keeps working, but it won't be offered newer ones.</li>
+        <li>Captelier asks before it checks for updates automatically. Check for Updates… still works whenever you choose it.</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.12.1-beta.284/Captelier-Beta-e39d7e0.dmg" type="application/octet-stream" sparkle:edSignature="tXy4ifmVdbeca4q16DFn0ePryu8G4A3ozl9PnUaO8MtYZfQLHtYA01yI4VOG8tTHjV7ykPMA9CoDxgGxJZtzDw==" length="6805508"/>
+      <!-- commit: e39d7e0 -->
+    </item>
+    <item>
       <title>Captelier 0.10.16 beta (build 240)</title>
       <pubDate>Wed, 23 Dec 2026 23:47:08 +0000</pubDate>
       <sparkle:version>240</sparkle:version>

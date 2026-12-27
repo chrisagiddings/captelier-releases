@@ -4,6 +4,20 @@
     <title>Captelier</title>
     <!-- New items go below this line. -->
     <item>
+      <title>Captelier 0.12.2 beta (build 285)</title>
+      <pubDate>Sun, 27 Dec 2026 01:30:19 +0000</pubDate>
+      <sparkle:version>285</sparkle:version>
+      <sparkle:shortVersionString>0.12.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<ul>
+        <li>"File Latest Screenshot" now tells you when the latest screenshot is already in the project you chose, instead of saying it was filed again.</li>
+      </ul>]]></description>
+      <enclosure url="https://github.com/chrisagiddings/captelier-releases/releases/download/v0.12.2-beta.285/Captelier-Beta-3d7bccc.dmg" type="application/octet-stream" sparkle:edSignature="kvVsj0QLhDmbjTfOIihU2u5nb0kgS7zDgb5JrgxyhA5plhqVTy1XbfrvCvYv/FzjdSH2rbVdJi6PXZtCeuKrBA==" length="6805798"/>
+      <!-- commit: 3d7bccc -->
+    </item>
+    <item>
       <title>Captelier 0.12.1 beta (build 284)</title>
       <pubDate>Sat, 26 Dec 2026 23:56:20 +0000</pubDate>
       <sparkle:version>284</sparkle:version>
